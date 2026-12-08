@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon CV</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e9edf2;
+            color: #333;
+            padding: 30px;
+        }
+
+        .cv {
+            max-width: 850px;
+            margin: auto;
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        header {
+            position: relative;
+            background-color: #17365d;
+            color: white;
+            padding: 35px 180px 35px 25px;
+            border-radius: 8px;
+            min-height: 150px;
+        }
+
+        header h1 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 16px;
+            color: #dce6f1;
+        }
+
+        .photo {
+            position: absolute;
+            top: 20px;
+            right: 25px;
+            width: 120px;
+            height: 120px;
+        }
+
+        .photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid white;
+        }
+
+        .contact {
+            background-color: #f1f4f8;
+            padding: 18px;
+            margin: 20px 0;
+            border-left: 4px solid #17365d;
+            border-radius: 5px;
+        }
+
+        .contact p {
+            margin: 7px 0;
+            font-size: 14px;
+        }
+
+        section {
+            margin-bottom: 22px;
+        }
+
+        section h2 {
+            color: #17365d;
+            font-size: 20px;
+            border-bottom: 2px solid #17365d;
+            padding-bottom: 8px;
+            margin-bottom: 12px;
+        }
+
+        section p {
+            line-height: 1.7;
+            font-size: 15px;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+
+        @media screen and (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            .cv {
+                padding: 15px;
+            }
+
+            header {
+                padding: 25px 15px 150px;
+                text-align: center;
+            }
+
+            header h1 {
+                font-size: 22px;
+            }
+
+            .photo {
+                top: auto;
+                bottom: 15px;
+                left: 50%;
+                right: auto;
+                transform: translateX(-50%);
+                width: 110px;
+                height: 110px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="cv">
+
+        <header>
+            <div class="photo">
+                <img src="Gallery.jpg" alt="Photo">
+            </div>
+
+            <h1>LIVA RANAIVOSOA Norariana</h1>
+            <p>Étudiant / Développeur Web</p>
+        </header>
+
+        <div class="contact">
+            <p>Téléphone : 038 33 079 30</p>
+            <p>Email : ichirah03@gmail.com</p>
+            <p>Adresse : Antananarivo, Madagascar</p>
+            <p>GitHub : Norariana</p>
+        </div>
+
+        <section>
+            <h2>Profil personnel</h2>
+            <p>
+                Je suis une personne motivée, sérieuse et dynamique.
+                J'aime apprendre de nouvelles compétences et travailler
+                en équipe.
+            </p>
+        </section>
+
+        <section>
+            <h2>Formation</h2>
+            <p><strong>2025 - 2026 :</strong> Études universitaires</p>
+            <p><strong>2024 :</strong> Baccalauréat</p>
+        </section>
+
+        <section>
+            <h2>Compétences</h2>
+            <ul>
+                <li>HTML et CSS</li>
+                <li>Programmation en Python</li>
+                <li>Programmation en C</li>
+                <li>Microsoft Word et Excel</li>
+                <li>Travail en équipe</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Expériences professionnelles</h2>
+            <p>Débutant : à la recherche d'une première expérience.</p>
+        </section>
+
+        <section>
+            <h2>Langues</h2>
+            <ul>
+                <li>Français : intermédiaire</li>
+                <li>Malagasy : courant</li>
+                <li>Anglais : débutant</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Centres d'intérêt</h2>
+            <ul>
+                <li>Informatique</li>
+                <li>Technologies</li>
+                <li>Sport</li>
+                <li>Jeux vidéo</li>
+            </ul>
+        </section>
+
+    </div>
+
+</body>
+</html>
